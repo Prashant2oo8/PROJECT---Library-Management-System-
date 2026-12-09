@@ -92,7 +92,7 @@ PreparedStatement is used for parameterized queries to help prevent SQL injectio
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Prashant2oo8/PROJECT---Library-Management-System-.git
 ```
 
 ### Step 2: Create the Database
